@@ -45,7 +45,8 @@ footer{color:var(--mut);font-size:13px;margin-top:56px}
 /* Para sumar un dashboard: agregar un objeto a esta lista */
 const DASH=[
   {t:'Cine en números 2025',tag:'Cine · Global y Latinoamérica',d:'El cine dejó de ser un hábito y pasó a ser un evento. Taquilla del siglo, ventanas de estreno, formatos premium, franquicias, terror vs. superhéroes y el mercado latinoamericano.',img:'cine.jpg',url:'https://juanignaciofernandez-eng.github.io/cine-en-numeros/'},
-  {t:'Streaming en números 2026',tag:'Streaming · Series y plataformas',d:'Las series tardan más en volver, cuestan como películas y pierden público. Las plataformas ya ganan plata, pero con las reglas de la TV: precios más altos, publicidad, deportes en vivo y fusiones.',img:'streaming.jpg',url:'https://juanignaciofernandez-eng.github.io/streaming-en-numeros/'}
+  {t:'Streaming en números 2026',tag:'Streaming · Series y plataformas',d:'Las series tardan más en volver, cuestan como películas y pierden público. Las plataformas ya ganan plata, pero con las reglas de la TV: precios más altos, publicidad, deportes en vivo y fusiones.',img:'streaming.jpg',url:'https://juanignaciofernandez-eng.github.io/streaming-en-numeros/'},
+  {t:'Videojuegos en números 2026',tag:'Videojuegos · Industria, juegos y cine',d:'Factura el triple que el cine y la música juntos y aun así despide. De dónde sale la plata, quién gana adentro, el indie, las sagas que llegan al cine y GTA VI como jefe final.',img:'videojuegos.jpg',url:'https://juanignaciofernandez-eng.github.io/videojuegos-en-numeros/'}
 ];
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 document.getElementById('grid').innerHTML=DASH.map(x=>`<a class="card" href="${x.url}"><img src="${x.img}" alt="Vista previa de ${esc(x.t)}" loading="lazy"><div class="cb"><div class="tag">${esc(x.tag)}</div><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p><span class="go">Ver dashboard →</span></div></a>`).join('');
